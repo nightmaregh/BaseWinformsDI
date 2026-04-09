@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|c:\\codigo\\c sharp\\basewinformsdi\\interfaces\\icategoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|solutionrelative:interfaces\\icategoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|c:\\codigo\\c sharp\\basewinformsdi\\repositorios\\categoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|solutionrelative:repositorios\\categoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|c:\\codigo\\c sharp\\basewinformsdi\\servicios\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|solutionrelative:servicios\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|c:\\codigo\\c sharp\\basewinformsdi\\servicios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|solutionrelative:servicios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|c:\\codigo\\c sharp\\basewinformsdi\\servicios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|solutionrelative:servicios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|c:\\codigo\\c sharp\\basewinformsdi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|c:\\codigo\\c sharp\\basewinformsdi\\servicios\\categoriaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2541AE65-9921-856C-623D-E9C3D8B3B7CD}|BaseWinformsDI.csproj|solutionrelative:servicios\\categoriaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Servicios\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Servicios\\Form1.Designer.cs",
+              "ToolTip": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Servicios\\Form1.Designer.cs",
+              "RelativeToolTip": "Servicios\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T20:40:25.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Servicios\\Form1.cs",
+              "RelativeDocumentMoniker": "Servicios\\Form1.cs",
+              "ToolTip": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Servicios\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Servicios\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T20:40:21.338Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Servicios\\Form1.cs",
+              "RelativeDocumentMoniker": "Servicios\\Form1.cs",
+              "ToolTip": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Servicios\\Form1.cs",
+              "RelativeToolTip": "Servicios\\Form1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIA4wBsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T14:02:21.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoriaRepositorio.cs",
+              "DocumentMoniker": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Repositorios\\CategoriaRepositorio.cs",
+              "RelativeDocumentMoniker": "Repositorios\\CategoriaRepositorio.cs",
+              "ToolTip": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Repositorios\\CategoriaRepositorio.cs",
+              "RelativeToolTip": "Repositorios\\CategoriaRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:33:20.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ICategoriaRepositorio.cs",
+              "DocumentMoniker": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Interfaces\\ICategoriaRepositorio.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ICategoriaRepositorio.cs",
+              "ToolTip": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Interfaces\\ICategoriaRepositorio.cs",
+              "RelativeToolTip": "Interfaces\\ICategoriaRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:31:44.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriaServicio.cs",
+              "DocumentMoniker": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Servicios\\CategoriaServicio.cs",
+              "RelativeDocumentMoniker": "Servicios\\CategoriaServicio.cs",
+              "ToolTip": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Servicios\\CategoriaServicio.cs",
+              "RelativeToolTip": "Servicios\\CategoriaServicio.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T20:01:44.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\CODIGO\\C SHARP\\BaseWinformsDI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:25:11.6Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
